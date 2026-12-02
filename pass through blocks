@@ -1,0 +1,4 @@
+ff="setWalkThroughType"
+fh=api[ff]
+let fd="Light Blue Portal"
+fh(myId,fd,false)
